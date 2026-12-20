@@ -16,29 +16,27 @@
       "Excel"
     ],
     "tailored": {
-      "summary": "Detail-oriented entry-level Data and Business Intelligence Analyst with core technical skills in SQL, Python, Excel, and Tableau. Demonstrates strong analytical capabilities through a Deloitte data analytics simulation, with hands-on experience classifying complex data sets, building interactive dashboards, and drawing business conclusions.",
+      "summary": "Analytically minded candidate with core strengths in data analysis, SQL, Python, Excel, and data visualization tools including Tableau and Power BI. Experienced in classifying complex datasets, identifying patterns, and delivering actionable business conclusions and dashboards through simulation work. Eager to leverage strong analytical abilities and AI fundamentals to support content analysis and strategic decision-making.",
       "highlighted_skills": [
-        "SQL",
-        "Excel",
-        "Tableau",
-        "Data Analysis",
         "Data Visualization",
+        "Tableau",
+        "Excel",
+        "SQL",
         "Python",
-        "Query Optimization",
-        "Database Design",
-        "Power BI"
+        "Power BI",
+        "AI fundamentals",
+        "Database Design"
       ],
       "experience_bullets": [
-        "Utilized Excel to classify complex data sets and draw key business conclusions during a Deloitte data analytics job simulation.",
-        "Created an interactive data dashboard using Tableau to visualize key trends and support data-driven decisions.",
-        "Completed a Deloitte simulated project involving data analysis and forensic technology to resolve critical data scenarios."
+        "Conducted structured data analysis and investigative due diligence within a simulated corporate consulting environment",
+        "Engineered an interactive data dashboard using Tableau to visualize key trends and support informed decision-making",
+        "Leveraged Excel to categorize complex data sets, identify key patterns, and extract actionable business conclusions"
       ],
       "project_bullets": [
-        "Identified and resolved Clock Domain Crossing (CDC) issues in complex SoC designs, evaluating data patterns to mitigate metastability risks.",
-        "Implemented design verification strategies using industry-standard tools to enhance overall reliability.",
-        "Conducted educational sessions and created structured materials on digital fraud prevention and safe online practices."
+        "Conducted presentations and developed structured materials to communicate critical analytical insights regarding digital fraud and scam prevention",
+        "Applied rigorous attention to detail and analytical methodologies to detect, evaluate, and resolve complex metastability risks in SoC designs"
       ],
-      "why_matched": "The candidate's foundational expertise in Excel, Tableau, SQL, and data analysis from a Deloitte simulation aligns with the business intelligence and analytical reporting needs of the Business Analyst II role."
+      "why_matched": "Tailors the candidate's verified data classification, Tableau visualization, and Excel analysis capabilities to AlphaSense's focus on structured data analysis, pattern identification, and actionable business insights."
     },
     "tailored_resume_file": "greenhouse-alphasenseindia-8857585002.docx"
   },
@@ -59,27 +57,28 @@
       "Excel"
     ],
     "tailored": {
-      "summary": "Detail-oriented data analytics professional with foundational skills in Python, SQL, Excel, and Tableau for business intelligence and data visualization. Demonstrates strong analytical abilities derived from data analytics job simulations, focused on analyzing complex data to draw actionable business conclusions. Supported by a background in ECE and certifications in AI fundamentals.",
+      "summary": "Analytical and detail-oriented graduate skilled in business intelligence, data analysis, and visualization using SQL, Tableau, Power BI, and Excel. Proven ability to analyze datasets, classify information, and build interactive dashboards that communicate actionable insights to support strategic decision-making.",
       "highlighted_skills": [
+        "Data Visualization",
         "Tableau",
         "Excel",
-        "Data Visualization",
         "SQL",
-        "Python",
         "Power BI",
+        "Python",
         "Database Design",
         "Query Optimization"
       ],
       "experience_bullets": [
-        "Utilized Excel to classify complex dataset records and derive actionable business conclusions in a forensic analytics simulation.",
-        "Created dynamic data dashboards using Tableau to clearly communicate findings and data insights.",
-        "Completed a Deloitte data analytics simulation involving structured data analysis and forensic technology concepts."
+        "Conducted data analysis and forensic technology evaluations to identify patterns and solve complex data problems during a Deloitte job simulation.",
+        "Designed and deployed a data dashboard using Tableau to present key metrics and support data-driven decision-making.",
+        "Utilized Excel to structure, filter, and classify business data, translating findings into actionable conclusions."
       ],
       "project_bullets": [
-        "Identified and resolved Clock Domain Crossing issues in SoC designs using industry-standard verification tools, mitigating metastability risks.",
-        "Organized community awareness sessions and authored informative materials on cyber fraud prevention and safe digital practices."
+        "Identified, analyzed, and resolved complex Clock Domain Crossing issues to eliminate metastability risks and optimize design reliability.",
+        "Employed industry-standard verification tools and systematic analysis to validate SoC design performance under complex constraints.",
+        "Organized and led educational sessions on cyber fraud prevention, structuring information to drive community awareness and risk mitigation."
       ],
-      "why_matched": "The candidate aligns with the role's foundational requirements for business intelligence and data visualization through hands-on experience in Tableau, Excel, and analytical problem-solving."
+      "why_matched": "Highlights the candidate's core BI skills, data dashboarding with Tableau, and structured analytical experience in Excel to align with AlphaSense's focus on data intelligence and actionable reporting."
     },
     "tailored_resume_file": "greenhouse-alphasenseindia-8857605002.docx"
   },
@@ -100,28 +99,9 @@
       "Excel"
     ],
     "tailored": {
-      "summary": "Detail-oriented entry-level Business Intelligence and Data Analyst with hands-on experience in data analysis, visualization, Excel, Python, and SQL. Skilled in classifying complex datasets, creating Tableau dashboards, and deriving actionable business conclusions. Holds a solid foundation in Electronics and Communication Engineering along with fundamental AI knowledge.",
-      "highlighted_skills": [
-        "Data Visualization",
-        "Excel",
-        "Tableau",
-        "SQL",
-        "Python",
-        "Power BI",
-        "Database Design",
-        "AI fundamentals"
-      ],
-      "experience_bullets": [
-        "Completed a Deloitte data analytics job simulation involving forensic technology and data analysis to derive actionable business conclusions.",
-        "Utilized Excel for data classification and developed analytical data dashboards using Tableau to support decision-making."
-      ],
-      "project_bullets": [
-        "Identified and resolved Clock Domain Crossing issues in complex SoC designs using industry-standard tools to mitigate metastability risks.",
-        "Conducted community awareness sessions and prepared instructional materials regarding online scams, phishing, and cyber fraud prevention."
-      ],
-      "why_matched": "Matches the job's emphasis on data analysis, business intelligence, and drawing conclusions using Tableau, Excel, and analytical frameworks."
+      "why_matched": "Tailored resume unavailable for this job (AI step failed). Matched on skills: Python, SQL, Tableau, Data Visualization, Excel"
     },
-    "tailored_resume_file": "greenhouse-alphasenseindia-8857587002.docx"
+    "tailored_resume_file": null
   },
   {
     "source": "greenhouse",
@@ -137,9 +117,27 @@
       "SQL"
     ],
     "tailored": {
-      "why_matched": "Tailored resume unavailable for this job (AI step failed). Matched on skills: Python, SQL"
+      "summary": "Electronics and Communication Engineering graduate with a strong foundation in Python, database systems, and technical verification across the product development lifecycle. Adept at identifying technical risks, optimizing queries, and supporting reliable deployments through analytical problem-solving. Eager to contribute disciplined testing, automation fundamentals, and continuous learning to support scalable engineering operations at Razorpay.",
+      "highlighted_skills": [
+        "Python",
+        "Database Design",
+        "Query Optimization",
+        "SQL",
+        "AI fundamentals"
+      ],
+      "experience_bullets": [
+        "Supported end-to-end data analysis and forensic technology workflows during the Deloitte simulation, aligning deliverables with project quality goals",
+        "Developed visualization dashboards using Tableau to track metrics and drive operational visibility",
+        "Structured and classified operational datasets in Excel to support business evaluation and process optimization"
+      ],
+      "project_bullets": [
+        "Executed verification strategies across design phases to ensure system reliability and mitigate metastability risks in complex SoC architectures",
+        "Systematically detected, analyzed, and resolved integration issues utilizing industry-standard verification tools",
+        "Organized cybersecurity awareness initiatives focused on mitigating digital fraud, scam mechanisms, and online security risks"
+      ],
+      "why_matched": "Leveraged the candidate's core Python background, verification and testing experience from hardware engineering, and data analysis skills to align with the technical problem-solving and reliability focus of the DevOps role without adding unverified tools."
     },
-    "tailored_resume_file": null
+    "tailored_resume_file": "greenhouse-razorpaysoftwareprivatelimited-4730552005.docx"
   },
   {
     "source": "lever",
@@ -155,7 +153,62 @@
       "Excel"
     ],
     "tailored": {
-      "summary": "Entry-level engineering graduate with strong technical fundamentals in Python, SQL, Database Design, and Query Optimization. Passionate about solving complex data and technical problems while building scalable solutions. Demonstrates strong end-to-end project ownership and analytical problem-solving abilities.",
+      "why_matched": "Tailored resume unavailable for this job (AI step failed). Matched on skills: SQL, Excel"
+    },
+    "tailored_resume_file": null
+  },
+  {
+    "source": "remoteok",
+    "company": "Thomson Reuters",
+    "title": "Applications Support Analyst",
+    "location": "US Only",
+    "url": "https://remoteOK.com/remote-jobs/remote-applications-support-analyst-thomson-reuters-1139096",
+    "description": "<p><span><b>Job Description:</b>\u00c2\u00a0</span></p><br /><p><span><span><b>U.S. citizenship is required for this position, and the successful candidate must complete required fingerprinting/background screening</b></span></span></p><p><span><b><span></span></b>\u00c2\u00a0</span></p><p><span><span>The Application Support Analyst is responsible for providing courteous, timely, and effective operational and technical support for assigned application systems. The role includes minimizing customer and business impact, performing application debugging and troubleshooting using required diagnostic and support tools, analyzing application errors and logs, identifying root causes, and implementing or coordinating problem resolution. The position requires effective collaboration with Engineering and other technical teams for complex issues, along with clear documentation and communication throughout the investigation and resolution process. </span></span></p><br /><p><span><b>Key Responsibilities:</b> \u00e2\u0080\u00af\u00e2\u0080\u00af\u00c2\u00a0</span></p><p><span>In this opportunity as\u00e2\u0080\u00af<b>Application Support Analyst</b>, you will:\u00e2\u0080\u00af\u00e2\u0080\u00af\u00c2\u00a0</span></p><ul><li><span>Analyze application errors, logs (Datadog), system behavior, and configuration issues to identify potential root causes.\u00c2\u00a0</span></li></ul><ul><li><span>Work closely with other Systems Analysts, Sales, Professional Services, Customer Support, Customers and Prospects.\u00c2\u00a0</span></li></ul><ul><li><span>Review and analyze existing integrations and business processes and develop approaches for improving or further leveraging these systems.\u00c2\u00a0</span></li></ul><ul><li><span>Providing deep legal domain know-confidential data and security concept is more important because require for legal domain application analyst.\u00c2\u00a0</span></li></ul><ul><li><span>Perform detailed analysis of business integration with microservice concept. And API related deep knowledge, how microservice working in enterprise software.\u00c2\u00a0</span></li></ul><ul><li><span>Strong hands-on experience with Postman for API testing, issue investigation, troubleshooting, and debugging.\u00c2\u00a0</span></li></ul><ul><li><span>Strong hands-on experience in analyzing application and system logs using Datadog for issue investigation and debugging.\u00c2\u00a0</span></li></ul><ul><li><span>Perform development tool like Java, sprint boot, tomcat, MS SQL application configuration settings and.\u00c2\u00a0</span></li></ul><p><span><b><span></span></b>\u00c2\u00a0</span></p><p><span><b>Required Qualifications:\u00e2\u0080\u00af</b>\u00c2\u00a0</span></p><p><span>You\u00e2\u0080\u0099re\u00e2\u0080\u00afa fit for the role of\u00e2\u0080\u00af</span><span> </span><span><b>Application Support Analyst</b>\u00e2\u0080\u00afif you have the following required qualifications:\u00e2\u0080\u00af\u00e2\u0080\u00af\u00c2\u00a0</span></p><ul><li><span>Minimum qualification: Bachelor\u00e2\u0080\u0099s degree in Computer Science, Information Technology, or a related field.\u00c2\u00a0</span></li></ul><ul><li><span>Require work experience : 4 to 6 Years\u00c2\u00a0</span></li></ul><ul><li><span>Skill MUST require : Java, J2EE, JavaScript, JQuery, Restful API, Postman, Datadog, SQL, MS SQL, Intellij idea IDE., HTML, Microservice\u00c2\u00a0</span></li></ul><p><span>\u00e2\u0080\u00af\u00c2\u00a0</span></p><p><span><b>Preferred Qualifications:</b>\u00e2\u0080\u00af (Same above)\u00c2\u00a0</span></p><br /><p><span>#LI-LB1</span></p><p>\u00c2\u00a0</p><p>\u00c2\u00a0</p><p></p><p><b><span>What\u00e2\u0080\u0099s in it For You?</span></b></p><ul><li><p><span><b>Flexibility &amp; Work-Life Balance:</b> </span><span>Flex My Way is a set of supportive workplace policies designed to help manage personal and professional responsibilities, whether caring for family, giving back to the community, or finding time to refresh and reset. This builds upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve a better work-life balance.</span></p></li><li><p><span><b>Career Development and Growth:</b> </span><span>By fostering a culture of continuous learning and skill development, we prepare our talent to tackle tomorrow\u00e2\u0080\u0099s challenges and deliver real-world solutions. Our Grow My Way programming and skills-first approach ensures you have the tools and knowledge to grow, lead, and thrive in an AI-enabled future.</span></p></li><li><p><b><span>Industry Competitive Benefits:</span></b><span> We offer comprehensive benefit plans to include flexible vacation, two company-wide Mental Health Days off, access to the Headspace app, retirement savings, tuition reimbursement, employee incentive programs, and resources for mental, physical, and financial wellbeing.</span></p></li><li><p><span><b>Culture:</b> </span><span>Globally recognized, award-winning reputation for inclusion and belonging, flexibility, work-life balance, and more. We live by our values: Obsess over our Customers, Compete to Win, Challenge (Y)our Thinking, Act Fast / Learn Fast, and Stronger Together.</span></p></li><li><p><b><span>Social Impact:</span></b><span> Make an impact in your community with our Social Impact Institute. We offer employees two paid volunteer days off annually and opportunities to get involved with pro-bono consulting projects and Environmental, Social, and Governance (ESG) initiatives.</span></p></li><li><p><span><b>Making a Real-World Impact:</b>\u00e2\u0080\u00af</span><span>We are one of the few companies globally that helps its customers pursue justice, truth, and transparency. Together, with the professionals and institutions we serve, we help uphold the rule of law, turn the wheels of commerce, catch bad actors, report the facts, and provide trusted, unbiased information to people all over the world.</span></p></li></ul><p></p><p>\u00c2\u00a0</p><p>\u00c2\u00a0</p>In the United States, Thomson Reuters offers a comprehensive benefits package to our employees. Our benefit package includes market competitive health, dental, vision, disability, and life insurance programs, as well as a competitive 401k plan with company match. In addition, Thomson Reuters offers market leading work life benefits with competitive vacation, sick and safe paid time off, paid holidays (including two company mental health days off), parental leave, sabbatical leave. These benefits meet or exceeds the requirements of paid time off in accordance with any applicable state or municipal laws. Finally, Thomson Reuters offers the following additional benefits: optional hospital, accident and sickness insurance paid 100% by the employee; optional life and AD&amp;D insurance paid 100% by the employee; Flexible Spending and Health Savings Accounts; fitness reimbursement; access to Employee Assistance Program; Group Legal Identity Theft Protection benefit paid 100% by employee; access to 529 Plan; commuter benefits; Adoption &amp; Surrogacy Assistance; Tuition Reimbursement; and access to Employee Stock Purchase Plan.<p></p><p></p>Thomson Reuters complies with local laws that require upfront disclosure of the expected pay range for a position. The base compensation range varies across locations.&amp;#xa;&amp;#xa;For any eligible US locations, unless otherwise noted, the base compensation range for this role is $70,800 USD - $131,400 USD.&amp;#xa;&amp;#xa;Base pay is positioned within the range based on several factors including an individual\u00e2\u0080\u0099s knowledge, skills and experience with consideration given to internal equity. Base pay is one part of a comprehensive Total Reward program which also includes flexible and supportive benefits and other wellbeing programs.&amp;#xa;This role may also be eligible for an Annual Bonus based on a combination of enterprise and individual performance.&amp;#xa;<p></p><p></p>This job posting will close 01/14/2027.<p></p><p><b>About Us</b></p><p></p><p>Thomson Reuters informs the way forward by bringing together the trusted content and technology that people and organizations need to make the right decisions. We serve professionals across legal, tax, accounting, compliance, government, and media. Our products combine highly specialized software and insights to empower professionals with the data, intelligence, and solutions needed to make informed decisions, and to help institutions in their pursuit of justice, truth, and transparency. Reuters, part of Thomson Reuters, is a world leading provider of trusted journalism and news.</p><p></p><p>We are powered by the talents of 26,000 employees across more than 70 countries, where everyone has a chance to contribute and grow professionally in flexible work environments. At a time when objectivity, accuracy, fairness, and transparency are under attack, we consider it our duty to pursue them. Sound exciting? Join us and help shape the industries that move society forward.</p><p></p><p>As a global business, we rely on the unique backgrounds, perspectives, and experiences of all employees to deliver on our business goals. To ensure we can do that, we seek talented, qualified employees in all our operations around the world regardless of race, color, sex/gender, including pregnancy, gender identity and expression, national origin, religion, sexual orientation, disability, age, marital status, citizen status, veteran status, or any other protected classification under applicable law. Thomson Reuters is proud to be an Equal Employment Opportunity Employer providing a drug-free workplace.</p><p></p><p>We also make reasonable accommodations for qualified individuals with disabilities and for sincerely held religious beliefs in accordance with applicable law. More information on requesting an accommodation <a href=\"https://www.thomsonreuters.com/en/careers/our-commitment-to-candidates\"><span><u>here.</u></span></a></p><p></p><p>Learn more on how to protect yourself from fraudulent job postings <a href=\"https://www.thomsonreuters.com/en/careers/protect-yourself-from-fraudulent-job-postings\"><span><u>here.</u></span></a></p><p></p><p>More information about Thomson Reuters can be found on <a href=\"https://www.thomsonreuters.com/en\"><span><u>thomsonreuters.com</u></span></a></p><p></p><br/><br/>Please mention the word **FOND** and tag ROTguODkuNTMuMjM5 when applying to show you read the job post completely (#ROTguODkuNTMuMjM5). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+    "id": "remoteok-1139096",
+    "match_score": 4,
+    "matched_skills": [
+      "SQL",
+      "HTML"
+    ],
+    "tailored": {
+      "summary": "Detail-oriented technical graduate with strong foundations in SQL, database design, query optimization, and HTML, backed by Python Full Stack training. Demonstrates analytical problem-solving and diagnostic capabilities through technical simulations and complex engineering verification projects. Eager to leverage structured troubleshooting and data investigation skills to support and resolve application issues.",
+      "highlighted_skills": [
+        "SQL",
+        "Database Design",
+        "Query Optimization",
+        "HTML",
+        "Python",
+        "Excel"
+      ],
+      "experience_bullets": [
+        "Executed technical data analysis and forensic technology workflows to investigate data integrity issues during a Deloitte job simulation",
+        "Analyzed and classified datasets using Excel to diagnose trends and draw actionable business conclusions",
+        "Developed an interactive Tableau dashboard to track metrics, support operational visibility, and communicate analytical findings"
+      ],
+      "project_bullets": [
+        "Identified, investigated, and resolved complex Clock Domain Crossing issues in SoC architectures to eliminate metastability risks",
+        "Implemented rigorous verification and debugging strategies using industry-standard diagnostic tools to enhance system reliability",
+        "Conducted root-cause analysis on digital fraud and online scam mechanisms, preparing comprehensive educational materials on cyber security best practices"
+      ],
+      "why_matched": "The candidate's core competencies in SQL, database concepts, HTML, and analytical issue troubleshooting align with the technical problem-solving foundation needed for an Applications Support Analyst."
+    },
+    "tailored_resume_file": "remoteok-1139096.docx"
+  },
+  {
+    "source": "remoteok",
+    "company": "VetsEZ",
+    "title": "HealthShare Engineer (Remote Opportunity)",
+    "location": "US Only",
+    "url": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
+    "description": "<p><span>We are currently looking for a </span><b><strong>HealthShare Engineer</strong></b><span> for a 100% remote position supporting a large federal government healthcare modernization project. The selected candidate will support enterprise healthcare integration environments using InterSystems HealthShare, IRIS, and related middleware technologies, with a focus on production support, automation, CI/CD, and infrastructure reliability.</span></p><p><span>The HealthShare Engineer will work within a collaborative, DevSecOps-focused Agile environment, partnering with technical teams to maintain reliable production systems, streamline software delivery, and support enterprise integration capabilities.</span></p><p><span>The candidate must reside within the continental US.</span></p><p><b><strong>Responsibilities</strong></b></p><ul><li><span>Provide strategies and solutions for automating operations and improving software delivery methodologies and technology processes.</span></li><li><span>Maintain Continuous Integration and Continuous Delivery (CI/CD) pipelines and support backup, recovery, patching, and ADFS integrations.</span></li><li><span>Manage certificate administration, including updates and renewals across production and lower-level environments.</span></li><li><span>Provide Tier 3 support for HealthShare applications and related technologies.</span></li><li><span>Install, configure, patch, and maintain InterSystems base software and enterprise middleware applications.</span></li><li><span>Support OAuth and Single Sign-On (SSO) configuration and implementation efforts.</span></li><li><span>Take on additional tasks and responsibilities as needed to support team objectives and ensure the success of the project.</span></li></ul><p><b><strong>Requirements</strong></b></p><ul><li><span>Bachelor\u00e2\u0080\u0099s degree in Computer Science from an accredited college or university recognized by the U.S. Department of Education, or an equivalent degree. </span></li><li><span>3\u00e2\u0080\u00935 years of professional IT and/or Federal Government contracting experience and at least 2 years supporting production systems.</span></li><li><span>Hands-on experience with InterSystems Cach\u00c3\u00a9, IRIS, or HealthShare technologies, including installation, configuration, maintenance, or production support.</span></li><li><span>Experience automating infrastructure, testing, or deployments using Jenkins, Ansible, Python, or similar automation technologies.</span></li><li><span>Experience developing and maintaining CI/CD processes, working with Unix/Linux and Apache environments, and supporting cloud platforms such as AWS, Microsoft Azure, or Google Cloud Platform (GCP).</span></li><li><span>Strong troubleshooting and problem-solving skills with excellent attention to detail and the ability to diagnose production application and infrastructure issues.</span></li><li><span>Strong communication and collaboration skills with experience working in Agile and/or SAFe environments and applying DevOps practices.</span></li></ul><p><b><strong>Additional Qualifications</strong></b></p><ul><li><span>Experience with monitoring and observability platforms such as AWS CloudWatch, Splunk, and Dynatrace.</span></li><li><span>Experience supporting Department of Veterans Affairs (VA) environments and large-scale enterprise middleware applications.</span></li><li><span>AWS Certified Solutions Architect \u00e2\u0080\u0093 Associate certification is preferred.</span></li></ul><p><b><strong>Security Clearance Requirements</strong></b></p><ul><li><span>U.S. Citizenship is required.</span></li><li><span>All selected candidates must successfully complete a background check.</span></li><li><span>Ability to obtain and maintain a Government/Public Trust clearance, including required fingerprinting, when required for the position.</span></li></ul><p><b><strong>Benefits</strong></b></p><ul><li><span>Medical/Dental/Vision</span></li><li><span>401k with Employer Match</span></li><li><span>PTO + Federal Holidays</span></li><li><span>Corporate Laptop</span></li><li><span>Training Opportunities</span></li><li><span>Remote Opportunity</span></li></ul><p><span>VetsEZ is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.</span></p><p><span>Sorry, we are unable to offer sponsorship at this time.</span></p><br/><br/>Please mention the word **LUSTROUS** and tag ROTguODkuNTMuMjM5 when applying to show you read the job post completely (#ROTguODkuNTMuMjM5). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+    "id": "remoteok-1139034",
+    "match_score": 4,
+    "matched_skills": [
+      "Python",
+      "Excel"
+    ],
+    "tailored": {
+      "summary": "Detail-oriented engineering graduate with a solid foundation in Python, database design, and technical problem-solving. Demonstrates strong analytical and troubleshooting capabilities from system verification and data analysis projects, adaptable to supporting technical operations and automation objectives.",
       "highlighted_skills": [
         "Python",
         "SQL",
@@ -165,109 +218,17 @@
         "Excel"
       ],
       "experience_bullets": [
-        "Completed Deloitte data analytics job simulation, analyzing complex datasets to solve core technical and business problems",
-        "Created interactive data dashboards using Tableau to clearly communicate findings",
-        "Utilized Excel for structured data classification and actionable analytical conclusions"
+        "Applied analytical methods to investigate technical and forensic data scenarios during a Deloitte job simulation",
+        "Processed and categorized operational data in Excel to isolate issues and support data-driven conclusions",
+        "Created interactive data visualizations in Tableau to communicate system metrics and analytical findings"
       ],
       "project_bullets": [
-        "Identified and resolved Clock Domain Crossing (CDC) issues in complex SoC designs to ensure system reliability",
-        "Implemented structured CDC verification strategies using industry-standard tools to mitigate risks",
-        "Conducted community awareness sessions on digital fraud prevention and safe online practices"
+        "Diagnosed, troubleshoot, and resolved Clock Domain Crossing issues in complex designs to ensure system stability and reliability",
+        "Implemented structured verification strategies using industry tools to detect metastability risks and improve design integrity",
+        "Researched digital security vulnerabilities and delivered instructional materials on cyber fraud prevention"
       ],
-      "why_matched": "Highlights the candidate's foundational backend-relevant skills in Python, SQL, and Database Design while strictly reflecting their actual academic and project background."
-    },
-    "tailored_resume_file": "lever-meesho-cb16706c-296f-4567-a41f-86206a54ee29.docx"
-  },
-  {
-    "source": "remoteok",
-    "company": "Thomson Reuters",
-    "title": "Applications Support Analyst",
-    "location": "US Only",
-    "url": "https://remoteOK.com/remote-jobs/remote-applications-support-analyst-thomson-reuters-1139096",
-    "description": "<p><span><b>Job Description:</b>\u00c2\u00a0</span></p><br /><p><span><span><b>U.S. citizenship is required for this position, and the successful candidate must complete required fingerprinting/background screening</b></span></span></p><p><span><b><span></span></b>\u00c2\u00a0</span></p><p><span><span>The Application Support Analyst is responsible for providing courteous, timely, and effective operational and technical support for assigned application systems. The role includes minimizing customer and business impact, performing application debugging and troubleshooting using required diagnostic and support tools, analyzing application errors and logs, identifying root causes, and implementing or coordinating problem resolution. The position requires effective collaboration with Engineering and other technical teams for complex issues, along with clear documentation and communication throughout the investigation and resolution process. </span></span></p><br /><p><span><b>Key Responsibilities:</b> \u00e2\u0080\u00af\u00e2\u0080\u00af\u00c2\u00a0</span></p><p><span>In this opportunity as\u00e2\u0080\u00af<b>Application Support Analyst</b>, you will:\u00e2\u0080\u00af\u00e2\u0080\u00af\u00c2\u00a0</span></p><ul><li><span>Analyze application errors, logs (Datadog), system behavior, and configuration issues to identify potential root causes.\u00c2\u00a0</span></li></ul><ul><li><span>Work closely with other Systems Analysts, Sales, Professional Services, Customer Support, Customers and Prospects.\u00c2\u00a0</span></li></ul><ul><li><span>Review and analyze existing integrations and business processes and develop approaches for improving or further leveraging these systems.\u00c2\u00a0</span></li></ul><ul><li><span>Providing deep legal domain know-confidential data and security concept is more important because require for legal domain application analyst.\u00c2\u00a0</span></li></ul><ul><li><span>Perform detailed analysis of business integration with microservice concept. And API related deep knowledge, how microservice working in enterprise software.\u00c2\u00a0</span></li></ul><ul><li><span>Strong hands-on experience with Postman for API testing, issue investigation, troubleshooting, and debugging.\u00c2\u00a0</span></li></ul><ul><li><span>Strong hands-on experience in analyzing application and system logs using Datadog for issue investigation and debugging.\u00c2\u00a0</span></li></ul><ul><li><span>Perform development tool like Java, sprint boot, tomcat, MS SQL application configuration settings and.\u00c2\u00a0</span></li></ul><p><span><b><span></span></b>\u00c2\u00a0</span></p><p><span><b>Required Qualifications:\u00e2\u0080\u00af</b>\u00c2\u00a0</span></p><p><span>You\u00e2\u0080\u0099re\u00e2\u0080\u00afa fit for the role of\u00e2\u0080\u00af</span><span> </span><span><b>Application Support Analyst</b>\u00e2\u0080\u00afif you have the following required qualifications:\u00e2\u0080\u00af\u00e2\u0080\u00af\u00c2\u00a0</span></p><ul><li><span>Minimum qualification: Bachelor\u00e2\u0080\u0099s degree in Computer Science, Information Technology, or a related field.\u00c2\u00a0</span></li></ul><ul><li><span>Require work experience : 4 to 6 Years\u00c2\u00a0</span></li></ul><ul><li><span>Skill MUST require : Java, J2EE, JavaScript, JQuery, Restful API, Postman, Datadog, SQL, MS SQL, Intellij idea IDE., HTML, Microservice\u00c2\u00a0</span></li></ul><p><span>\u00e2\u0080\u00af\u00c2\u00a0</span></p><p><span><b>Preferred Qualifications:</b>\u00e2\u0080\u00af (Same above)\u00c2\u00a0</span></p><br /><p><span>#LI-LB1</span></p><p>\u00c2\u00a0</p><p>\u00c2\u00a0</p><p></p><p><b><span>What\u00e2\u0080\u0099s in it For You?</span></b></p><ul><li><p><span><b>Flexibility &amp; Work-Life Balance:</b> </span><span>Flex My Way is a set of supportive workplace policies designed to help manage personal and professional responsibilities, whether caring for family, giving back to the community, or finding time to refresh and reset. This builds upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve a better work-life balance.</span></p></li><li><p><span><b>Career Development and Growth:</b> </span><span>By fostering a culture of continuous learning and skill development, we prepare our talent to tackle tomorrow\u00e2\u0080\u0099s challenges and deliver real-world solutions. Our Grow My Way programming and skills-first approach ensures you have the tools and knowledge to grow, lead, and thrive in an AI-enabled future.</span></p></li><li><p><b><span>Industry Competitive Benefits:</span></b><span> We offer comprehensive benefit plans to include flexible vacation, two company-wide Mental Health Days off, access to the Headspace app, retirement savings, tuition reimbursement, employee incentive programs, and resources for mental, physical, and financial wellbeing.</span></p></li><li><p><span><b>Culture:</b> </span><span>Globally recognized, award-winning reputation for inclusion and belonging, flexibility, work-life balance, and more. We live by our values: Obsess over our Customers, Compete to Win, Challenge (Y)our Thinking, Act Fast / Learn Fast, and Stronger Together.</span></p></li><li><p><b><span>Social Impact:</span></b><span> Make an impact in your community with our Social Impact Institute. We offer employees two paid volunteer days off annually and opportunities to get involved with pro-bono consulting projects and Environmental, Social, and Governance (ESG) initiatives.</span></p></li><li><p><span><b>Making a Real-World Impact:</b>\u00e2\u0080\u00af</span><span>We are one of the few companies globally that helps its customers pursue justice, truth, and transparency. Together, with the professionals and institutions we serve, we help uphold the rule of law, turn the wheels of commerce, catch bad actors, report the facts, and provide trusted, unbiased information to people all over the world.</span></p></li></ul><p></p><p>\u00c2\u00a0</p><p>\u00c2\u00a0</p>In the United States, Thomson Reuters offers a comprehensive benefits package to our employees. Our benefit package includes market competitive health, dental, vision, disability, and life insurance programs, as well as a competitive 401k plan with company match. In addition, Thomson Reuters offers market leading work life benefits with competitive vacation, sick and safe paid time off, paid holidays (including two company mental health days off), parental leave, sabbatical leave. These benefits meet or exceeds the requirements of paid time off in accordance with any applicable state or municipal laws. Finally, Thomson Reuters offers the following additional benefits: optional hospital, accident and sickness insurance paid 100% by the employee; optional life and AD&amp;D insurance paid 100% by the employee; Flexible Spending and Health Savings Accounts; fitness reimbursement; access to Employee Assistance Program; Group Legal Identity Theft Protection benefit paid 100% by employee; access to 529 Plan; commuter benefits; Adoption &amp; Surrogacy Assistance; Tuition Reimbursement; and access to Employee Stock Purchase Plan.<p></p><p></p>Thomson Reuters complies with local laws that require upfront disclosure of the expected pay range for a position. The base compensation range varies across locations.&amp;#xa;&amp;#xa;For any eligible US locations, unless otherwise noted, the base compensation range for this role is $70,800 USD - $131,400 USD.&amp;#xa;&amp;#xa;Base pay is positioned within the range based on several factors including an individual\u00e2\u0080\u0099s knowledge, skills and experience with consideration given to internal equity. Base pay is one part of a comprehensive Total Reward program which also includes flexible and supportive benefits and other wellbeing programs.&amp;#xa;This role may also be eligible for an Annual Bonus based on a combination of enterprise and individual performance.&amp;#xa;<p></p><p></p>This job posting will close 01/14/2027.<p></p><p><b>About Us</b></p><p></p><p>Thomson Reuters informs the way forward by bringing together the trusted content and technology that people and organizations need to make the right decisions. We serve professionals across legal, tax, accounting, compliance, government, and media. Our products combine highly specialized software and insights to empower professionals with the data, intelligence, and solutions needed to make informed decisions, and to help institutions in their pursuit of justice, truth, and transparency. Reuters, part of Thomson Reuters, is a world leading provider of trusted journalism and news.</p><p></p><p>We are powered by the talents of 26,000 employees across more than 70 countries, where everyone has a chance to contribute and grow professionally in flexible work environments. At a time when objectivity, accuracy, fairness, and transparency are under attack, we consider it our duty to pursue them. Sound exciting? Join us and help shape the industries that move society forward.</p><p></p><p>As a global business, we rely on the unique backgrounds, perspectives, and experiences of all employees to deliver on our business goals. To ensure we can do that, we seek talented, qualified employees in all our operations around the world regardless of race, color, sex/gender, including pregnancy, gender identity and expression, national origin, religion, sexual orientation, disability, age, marital status, citizen status, veteran status, or any other protected classification under applicable law. Thomson Reuters is proud to be an Equal Employment Opportunity Employer providing a drug-free workplace.</p><p></p><p>We also make reasonable accommodations for qualified individuals with disabilities and for sincerely held religious beliefs in accordance with applicable law. More information on requesting an accommodation <a href=\"https://www.thomsonreuters.com/en/careers/our-commitment-to-candidates\"><span><u>here.</u></span></a></p><p></p><p>Learn more on how to protect yourself from fraudulent job postings <a href=\"https://www.thomsonreuters.com/en/careers/protect-yourself-from-fraudulent-job-postings\"><span><u>here.</u></span></a></p><p></p><p>More information about Thomson Reuters can be found on <a href=\"https://www.thomsonreuters.com/en\"><span><u>thomsonreuters.com</u></span></a></p><p></p><br/><br/>Please mention the word **FOND** and tag RNTEuNTcuODcuMjQw when applying to show you read the job post completely (#RNTEuNTcuODcuMjQw). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-    "id": "remoteok-1139096",
-    "match_score": 4,
-    "matched_skills": [
-      "SQL",
-      "HTML"
-    ],
-    "tailored": {
-      "why_matched": "Tailored resume unavailable for this job (AI step failed). Matched on skills: SQL, HTML"
-    },
-    "tailored_resume_file": null
-  },
-  {
-    "source": "remoteok",
-    "company": "VetsEZ",
-    "title": "HealthShare Engineer (Remote Opportunity)",
-    "location": "US Only",
-    "url": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
-    "description": "<p><span>We are currently looking for a </span><b><strong>HealthShare Engineer</strong></b><span> for a 100% remote position supporting a large federal government healthcare modernization project. The selected candidate will support enterprise healthcare integration environments using InterSystems HealthShare, IRIS, and related middleware technologies, with a focus on production support, automation, CI/CD, and infrastructure reliability.</span></p><p><span>The HealthShare Engineer will work within a collaborative, DevSecOps-focused Agile environment, partnering with technical teams to maintain reliable production systems, streamline software delivery, and support enterprise integration capabilities.</span></p><p><span>The candidate must reside within the continental US.</span></p><p><b><strong>Responsibilities</strong></b></p><ul><li><span>Provide strategies and solutions for automating operations and improving software delivery methodologies and technology processes.</span></li><li><span>Maintain Continuous Integration and Continuous Delivery (CI/CD) pipelines and support backup, recovery, patching, and ADFS integrations.</span></li><li><span>Manage certificate administration, including updates and renewals across production and lower-level environments.</span></li><li><span>Provide Tier 3 support for HealthShare applications and related technologies.</span></li><li><span>Install, configure, patch, and maintain InterSystems base software and enterprise middleware applications.</span></li><li><span>Support OAuth and Single Sign-On (SSO) configuration and implementation efforts.</span></li><li><span>Take on additional tasks and responsibilities as needed to support team objectives and ensure the success of the project.</span></li></ul><p><b><strong>Requirements</strong></b></p><ul><li><span>Bachelor\u00e2\u0080\u0099s degree in Computer Science from an accredited college or university recognized by the U.S. Department of Education, or an equivalent degree. </span></li><li><span>3\u00e2\u0080\u00935 years of professional IT and/or Federal Government contracting experience and at least 2 years supporting production systems.</span></li><li><span>Hands-on experience with InterSystems Cach\u00c3\u00a9, IRIS, or HealthShare technologies, including installation, configuration, maintenance, or production support.</span></li><li><span>Experience automating infrastructure, testing, or deployments using Jenkins, Ansible, Python, or similar automation technologies.</span></li><li><span>Experience developing and maintaining CI/CD processes, working with Unix/Linux and Apache environments, and supporting cloud platforms such as AWS, Microsoft Azure, or Google Cloud Platform (GCP).</span></li><li><span>Strong troubleshooting and problem-solving skills with excellent attention to detail and the ability to diagnose production application and infrastructure issues.</span></li><li><span>Strong communication and collaboration skills with experience working in Agile and/or SAFe environments and applying DevOps practices.</span></li></ul><p><b><strong>Additional Qualifications</strong></b></p><ul><li><span>Experience with monitoring and observability platforms such as AWS CloudWatch, Splunk, and Dynatrace.</span></li><li><span>Experience supporting Department of Veterans Affairs (VA) environments and large-scale enterprise middleware applications.</span></li><li><span>AWS Certified Solutions Architect \u00e2\u0080\u0093 Associate certification is preferred.</span></li></ul><p><b><strong>Security Clearance Requirements</strong></b></p><ul><li><span>U.S. Citizenship is required.</span></li><li><span>All selected candidates must successfully complete a background check.</span></li><li><span>Ability to obtain and maintain a Government/Public Trust clearance, including required fingerprinting, when required for the position.</span></li></ul><p><b><strong>Benefits</strong></b></p><ul><li><span>Medical/Dental/Vision</span></li><li><span>401k with Employer Match</span></li><li><span>PTO + Federal Holidays</span></li><li><span>Corporate Laptop</span></li><li><span>Training Opportunities</span></li><li><span>Remote Opportunity</span></li></ul><p><span>VetsEZ is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.</span></p><p><span>Sorry, we are unable to offer sponsorship at this time.</span></p><br/><br/>Please mention the word **LUSTROUS** and tag RNTEuNTcuODcuMjQw when applying to show you read the job post completely (#RNTEuNTcuODcuMjQw). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-    "id": "remoteok-1139034",
-    "match_score": 4,
-    "matched_skills": [
-      "Python",
-      "Excel"
-    ],
-    "tailored": {
-      "summary": "Detail-oriented Electronics and Communication Engineering graduate with foundational expertise in Python, database concepts, and technical problem-solving. Demonstrates practical experience in data analysis, dashboard creation, and complex technical verification workflows. Eager to leverage strong Python programming and technical analysis skills to support technical projects and team objectives.",
-      "highlighted_skills": [
-        "Python",
-        "Database Design",
-        "Query Optimization",
-        "SQL",
-        "Data Visualization",
-        "AI fundamentals"
-      ],
-      "experience_bullets": [
-        "Completed a Deloitte job simulation focused on technical data analysis and forensic technology processes.",
-        "Used Excel to structure and classify data to draw clear analytical conclusions.",
-        "Created an interactive data dashboard using Tableau to visualize key operational metrics."
-      ],
-      "project_bullets": [
-        "Identified and resolved technical Clock Domain Crossing issues in complex SoC designs to improve reliability.",
-        "Implemented rigorous verification strategies using industry-standard tools to detect and mitigate risks.",
-        "Conducted educational sessions and prepared comprehensive materials on digital security and fraud prevention."
-      ],
-      "why_matched": "Tailored the resume to highlight candidate's Python background, database knowledge, and analytical troubleshooting skills relevant to technical support without fabricating experience."
+      "why_matched": "Highlights transferable Python proficiency, database fundamentals, and rigorous technical troubleshooting from the candidate's engineering background without overstating qualifications against the senior requirements."
     },
     "tailored_resume_file": "remoteok-1139034.docx"
-  },
-  {
-    "source": "remoteok",
-    "company": "ElevenLabs",
-    "title": "Safety Engineer (Backend Leaning)",
-    "location": "UK Only",
-    "url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
-    "description": "<h2>About ElevenLabs</h2><p>ElevenLabs is an AI research and product company transforming how we interact with technology.</p><p>We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.<br /><br />We have expanded from voice into three main platforms:</p><ul><li><p>ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.</p></li><li><p>ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.</p></li><li><p>ElevenAPI gives developers access to our leading AI audio foundational models.</p></li></ul><p>Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.</p><p></p><h2>How we work</h2><ul><li><p><strong>High-velocity: </strong>Rapid experimentation, lean autonomous teams, and minimal bureaucracy.</p></li><li><p><strong>Impact not job titles: </strong>We don\u00e2\u0080\u0099t have job titles. Instead, it\u00e2\u0080\u0099s about the impact you have. No task is above or beneath you.</p></li><li><p><strong>AI first:</strong> We use AI to move faster with higher-quality results. We do this across the whole company\u00e2\u0080\u0094from engineering to growth to operations.</p></li><li><p><strong>Excellence everywhere: </strong>Everything we do should match the quality of our AI models.</p></li><li><p><strong>Global team: </strong>We prioritize your talent, not your location.</p></li></ul><p></p><h2>What we offer</h2><ul><li><p><strong>Innovative culture:</strong> You\u00e2\u0080\u0099ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what\u00e2\u0080\u0099s possible.</p></li><li><p><strong>Growth paths: </strong>Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.</p></li><li><p><strong>Learning &amp; development</strong>: ElevenLabs proactively supports professional development through an annual discretionary stipend.</p></li><li><p><strong>Social travel</strong>: We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.</p></li><li><p><strong>Annual team offsite: </strong>Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Canc\u00c3\u00ban</p></li><li><p><strong>Co-working</strong>: If you\u00e2\u0080\u0099re not located near one of our main hubs, we offer a monthly co-working stipend.</p></li></ul><h2><strong>What you\u00e2\u0080\u0099ll do</strong></h2><ul><li><p><strong>Build safety systems:</strong> Design, develop, and scale automated moderation systems, abuse detection capabilities, and guardrails for AI agents across ElevenLabs\u00e2\u0080\u0099 products.</p></li><li><p><strong>Respond to emerging threats:</strong> Partner closely with the Investigations team to identify emerging abuse patterns, understand evolving threats, and continuously improve existing safety systems, detection mechanisms, and guardrails to address new risks.</p></li><li><p><strong>Own production infrastructure:</strong> Build and maintain a growing ecosystem of internal safety services, taking ownership of their architecture, deployment, reliability, monitoring, and ongoing operation.</p></li><li><p><strong>Bring ML models into production:</strong> Partner closely with ML engineers to deploy and integrate fine-tuned and proprietary ML models into production safety systems, ensuring they operate reliably and efficiently at scale.</p></li><li><p><strong>Build end-to-end solutions:</strong> Develop backend services, APIs, internal tools, and user-facing interfaces that enable effective moderation, safety operations, and policy enforcement.</p></li><li><p><strong>Collaborate across teams:</strong> Work closely with Product, Legal, and Safety Policy teams to translate business, regulatory, and policy requirements into scalable engineering solutions.</p><ul><li><p><strong>Product:</strong> Understand and navigate the tradeoffs between product growth, user experience, and platform safety.</p></li><li><p><strong>Legal:</strong> Translate legal and regulatory requirements into practical, scalable safety systems.</p></li><li><p><strong>Safety Policy:</strong> Collaborate on how safety policies are implemented technically, while helping inform policy decisions through an understanding of engineering capabilities and constraints.</p></li></ul></li><li><p><strong>Shape our technical direction:</strong> Contribute to architectural decisions and help define how our safety infrastructure evolves as our products, users, and safety challenges grow.</p></li></ul><h2><strong>Requirements</strong></h2><ul><li><p>5+ years of software engineering experience building and operating production systems.</p></li><li><p>Strong backend engineering experience, including designing APIs, working with databases, and building scalable services.</p></li><li><p>Proficiency in Python and experience with modern backend frameworks.</p></li><li><p>Experience building and maintaining distributed systems and cloud-based applications.</p></li><li><p>Comfortable owning systems end to end, from technical design and implementation through deployment, monitoring, and ongoing maintenance.</p></li><li><p>Experience working across different parts of the stack, with the ability to build internal tools or frontend interfaces when needed.</p></li><li><p>Strong problem-solving skills and an ability to navigate ambiguous requirements and make pragmatic engineering decisions.</p></li><li><p>Ability to collaborate effectively with engineers and non-technical stakeholders across different functions.</p></li></ul><h2><strong>Bonus</strong></h2><ul><li><p>Experience building Trust &amp; Safety, content moderation, fraud detection, or abuse prevention systems.</p></li><li><p>Experience building guardrails or safety infrastructure for AI agents and LLM-based applications.</p></li><li><p>Experience deploying and integrating ML models into production applications.</p></li><li><p>Familiarity with Kubernetes, Docker, CI/CD pipelines, and cloud infrastructure (AWS/GCP).</p></li><li><p>Experience with monitoring and observability tools such as Prometheus and Grafana.</p></li><li><p>Experience with React or other modern frontend frameworks.</p></li><li><p>Experience with real-time data processing, event-driven architectures, or technologies such as Kafka and Redis.</p></li></ul><h2><strong>Location</strong></h2><p>This role is remote and can be executed globally. If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw.</p><p>#LI-DNI</p><p><br />We are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.<br /><br />To find out how we use and protect your personal data during the hiring process, please see our <a href=\"https://elevenlabs.io/assets/pdf/candidate-privacy-notice.pdf\">Candidate Privacy Notice</a>.</p><br/><br/>Please mention the word **WHOLEHEARTEDLY** and tag RNTEuNTcuODcuMjQw when applying to show you read the job post completely (#RNTEuNTcuODcuMjQw). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-    "id": "remoteok-1138972",
-    "match_score": 4,
-    "matched_skills": [
-      "Python",
-      "Excel"
-    ],
-    "tailored": {
-      "summary": "Entry-level candidate with a B.Tech in Electronics and Communication Engineering, offering technical skills in Python, SQL, and AI fundamentals. Demonstrates hands-on experience in data analysis, forensic technology simulations, and fraud prevention awareness. Seeking to apply programming, query optimization, and data visualization capabilities to support backend data and safety systems.",
-      "highlighted_skills": [
-        "Python",
-        "SQL",
-        "AI fundamentals",
-        "Query Optimization",
-        "Database Design",
-        "Data Visualization"
-      ],
-      "experience_bullets": [
-        "Completed a data analytics job simulation with Deloitte Australia focusing on data analysis and forensic technology",
-        "Utilized Excel to classify datasets and derive meaningful conclusions to support decision-making",
-        "Developed an interactive data dashboard using Tableau to present technical analysis clearly"
-      ],
-      "project_bullets": [
-        "Raised awareness on cyber fraud prevention, phishing, and online scams by conducting sessions and preparing instructional materials",
-        "Identified and resolved Clock Domain Crossing (CDC) issues in complex SoC designs to mitigate metastability risks",
-        "Executed CDC verification strategies using industry-standard tools to enhance overall design reliability"
-      ],
-      "why_matched": "The candidate brings relevant skills in Python, AI fundamentals, data analysis, and digital fraud prevention awareness suited for an entry-level technical role in safety systems."
-    },
-    "tailored_resume_file": "remoteok-1138972.docx"
   }
 ]
