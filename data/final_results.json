@@ -16,27 +16,28 @@
       "Excel"
     ],
     "tailored": {
-      "summary": "Detail-oriented entry-level Data and Business Intelligence Analyst with core skills in SQL, Python, Excel, and Tableau. Demonstrates hands-on experience in data classification, identifying patterns, and creating interactive visualization dashboards to draw actionable business conclusions. Eager to apply analytical techniques, database design, and data visualization capabilities to support business analysis and operational decision-making.",
+      "summary": "Detail-oriented analyst with a strong foundation in SQL, Excel, and data visualization tools including Tableau and Power BI. Proven ability to classify complex data, uncover critical patterns, and build reporting dashboards to inform decision-making, complemented by foundational knowledge in AI technologies.",
       "highlighted_skills": [
-        "Tableau",
-        "Excel",
         "Data Visualization",
         "SQL",
-        "Python",
+        "Excel",
+        "Tableau",
         "Power BI",
+        "Python",
         "Database Design",
         "AI fundamentals"
       ],
       "experience_bullets": [
-        "Executed data analysis and forensic technology tasks within a Deloitte job simulation to analyze complex datasets and extract business insights.",
-        "Created an interactive data dashboard using Tableau to visualize patterns and present critical data findings clearly.",
-        "Utilized Excel for data classification and analysis to draw actionable business conclusions and support decision-making processes."
+        "Executed data analysis and forensic investigation workflows in a simulated consulting environment to evaluate structured and unstructured data",
+        "Built dynamic data dashboards in Tableau to communicate insights and facilitate data-driven decision-making",
+        "Leveraged Excel to categorize complex data sets, detect underlying trends, and deliver actionable business conclusions"
       ],
       "project_bullets": [
-        "Identified and resolved Clock Domain Crossing issues in complex SoC designs using verification strategies to enhance reliability and eliminate metastability risks.",
-        "Conducted sessions and developed informative materials on safe digital practices to raise awareness regarding cyber fraud and online scam prevention."
+        "Applied rigorous analytical methods to identify and resolve metastability issues and Clock Domain Crossing risks in SoC designs",
+        "Implemented verification strategies using standard technical tools to enhance system reliability and performance",
+        "Analyzed trends in digital scams and synthesized findings into structured educational materials and presentations on cyber fraud prevention"
       ],
-      "why_matched": "The candidate brings practical experience in Tableau dashboard creation, Excel data classification, and business conclusions from data analytics simulations, matching the core business intelligence and data reporting needs of the role."
+      "why_matched": "The candidate aligns with the role's analytical demands through hands-on practice in data manipulation, Tableau dashboard creation, and structured business reporting."
     },
     "tailored_resume_file": "greenhouse-alphasenseindia-8857585002.docx"
   },
@@ -57,27 +58,27 @@
       "Excel"
     ],
     "tailored": {
-      "summary": "Detail-oriented Data Analyst with a solid foundation in SQL, Excel, Tableau, and Python, holding a background in AI fundamentals. Experienced in classifying complex datasets, creating data dashboards, and drawing conclusions to support business decision-making.",
+      "summary": "Detail-oriented analyst with a solid technical foundation in data analysis, business intelligence, and visualization tools including Tableau, Excel, SQL, and Python. Demonstrated ability to analyze datasets, classify data, and produce visual dashboards that support business conclusions and data-driven decision-making. Eager to leverage strong analytical capabilities and an understanding of AI fundamentals to support content analysis and operational strategy.",
       "highlighted_skills": [
-        "Tableau",
-        "Excel",
         "Data Visualization",
+        "Excel",
+        "Tableau",
         "SQL",
         "Python",
+        "Power BI",
         "AI fundamentals",
         "Database Design"
       ],
       "experience_bullets": [
-        "Utilized Excel to classify data, analyze patterns, and draw actionable business conclusions.",
-        "Created an interactive data dashboard using Tableau to visualize key analytical metrics.",
-        "Completed a Deloitte job simulation focused on structured data analysis and forensic technology."
+        "Applied Excel to organize and classify data, identifying key patterns to draw actionable business conclusions and recommendations.",
+        "Designed and deployed an interactive data dashboard using Tableau to communicate analytical findings clearly to stakeholders.",
+        "Completed a Deloitte job simulation centered on data analysis and forensic technology, practicing rigorous analytical review and due diligence."
       ],
       "project_bullets": [
-        "Identified and resolved Clock Domain Crossing issues in complex SoC designs to improve reliability and reduce risks.",
-        "Implemented structured verification strategies using industry-standard tools to systematically detect metastability risks.",
-        "Conducted informational sessions and prepared materials to raise public awareness regarding digital fraud prevention and online safety practices."
+        "Conducted structured sessions and synthesized informational materials to effectively present critical insights on cyber risks and digital fraud prevention.",
+        "Applied rigorous problem-solving to identify, evaluate, and resolve complex structural issues, mitigating operational risks in technical system designs."
       ],
-      "why_matched": "Aligns core skills in Excel, Tableau dashboarding, and data analysis from the Deloitte job simulation with the role's focus on structured data analysis and insight generation."
+      "why_matched": "Aligns the candidate's hands-on experience in Excel data classification, Tableau dashboard creation, and analytical problem-solving with the role's focus on data-driven business intelligence and actionable reporting."
     },
     "tailored_resume_file": "greenhouse-alphasenseindia-8857605002.docx"
   },
@@ -98,29 +99,108 @@
       "Excel"
     ],
     "tailored": {
-      "summary": "Detail-oriented Engineering graduate with expertise in SQL, Python, Excel, Tableau, and Power BI. Possesses strong analytical skills with hands-on experience identifying patterns from data, performing data analysis, and creating visual dashboards during a Deloitte data analytics simulation. Capable of evaluating complex datasets to draw business conclusions and deliver actionable insights.",
+      "summary": "Analytical professional with foundational expertise in data analysis, business intelligence, and structured data handling using Excel, SQL, and Tableau. Proven ability through data simulations to analyze datasets, build interactive visual dashboards, and produce actionable conclusions for business and operational decision-making.",
       "highlighted_skills": [
+        "Data Visualization",
+        "Tableau",
+        "Excel",
+        "SQL",
+        "Python",
+        "Power BI"
+      ],
+      "experience_bullets": [
+        "Conducted simulated consulting engagements focusing on data analysis and forensic technology to inspect complex datasets and identify key patterns",
+        "Engineered an interactive business intelligence dashboard using Tableau to visualize metrics and deliver critical reporting information",
+        "Leveraged Excel to classify structured datasets, analyze patterns, and draw actionable business conclusions"
+      ],
+      "project_bullets": [
+        "Applied structured verification methodologies to evaluate complex system designs, detecting metastability risks and improving operational reliability",
+        "Synthesized and organized information regarding cyber fraud and phishing, preparing presentations and educational materials to deliver actionable security guidance"
+      ],
+      "why_matched": "The candidate's hands-on experience with Excel data classification, Tableau dashboard creation, and analytical problem-solving directly aligns with AlphaSense's focus on analyzing data and reporting insights to influence decision-making."
+    },
+    "tailored_resume_file": "greenhouse-alphasenseindia-8857587002.docx"
+  },
+  {
+    "source": "greenhouse",
+    "company": "razorpaysoftwareprivatelimited",
+    "title": "Analyst, Risk Management",
+    "location": "Bengaluru",
+    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764692005",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India\u2019s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we\u2019ve since grown into a fintech powerhouse driving India\u2019s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that\u2019s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India\u2019s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India\u2019s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you\u2019re curious, you\u2019ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say \u201cthank you.\u201d Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you\u2019ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Position Overview&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are seeking a detail-oriented Analyst, Risk Management to manage transaction monitoring, fraud detection, chargeback resolution, and Anti-Money Laundering (AML) controls. The ideal candidate will serve as a frontline defender against financial crime, working closely with merchants, customers, partner banks, and law enforcement agencies to minimize monetary losses and maintain institutional integrity.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;Roles and Responsibilities&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Transaction Monitoring &amp;amp; Fraud Prevention: Continuously monitor real-time merchant and customer transactions to identify anomalous behavior, suspicious patterns, velocity spikes, and fraud indicators, taking immediate action to mitigate exposure.&lt;/li&gt;\n&lt;li&gt;AML &amp;amp; CFT Compliance: Perform Anti-Money Laundering (AML) and Counter-Financing of Terrorism (CFT) reviews to detect pass-through activity, structuring/smurfing, and potential money laundering schemes.&lt;/li&gt;\n&lt;li&gt;Sanctions &amp;amp; PEP Screening: Execute sanctions screening against global watchlists (e.g., OFAC, UN, PEPs) during onboarding and ongoing transactional updates to prevent illicit actors from accessing platform services.&lt;/li&gt;\n&lt;li&gt;Risk Investigations &amp;amp; Data Analysis: Conduct end-to-end fraud and compliance investigations into flagged transactions. Perform quantitative data analysis on large transaction datasets to extract actionable insights, track fraud metrics, identify hidden anomaly patterns, and document detailed findings for potential SAR/STR filings.&lt;/li&gt;\n&lt;li&gt;Dispute &amp;amp; Chargeback Management: Handle transaction queries and dispute cases arising from customers; work closely with partner banks, card networks, and Cybercell to handle chargebacks, technical disputes, and ensure timely recovery to mitigate monetary losses.&lt;/li&gt;\n&lt;li&gt;Stakeholder &amp;amp; Merchant Engagement: Directly communicate with merchants and customers to clarify transaction discrepancies, gather required compliance documentation, and resolve operational queries in a professional manner.&lt;/li&gt;\n&lt;li&gt;Process Optimization &amp;amp; Reporting: Utilize Excel and data analysis techniques to build daily/weekly risk reporting dashboards, evaluate key risk indicators (KRIs), and provide inputs to optimize risk mitigation frameworks, operational workflows, and automated monitoring rules&lt;strong&gt;.&lt;/strong&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Skills and Experience Requirements&lt;/strong&gt;&lt;/h2&gt;\n&lt;h3&gt;&lt;strong&gt;Basic Qualifications &amp;amp; Experience&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Bachelor&#39;s Degree in Business, Finance, Criminology, Information Systems, Data Analytics, or a related field.2\u20133 Years of foundational experience in Risk Management, AML, Transaction Monitoring, Sanctions Screening, customer support platforms, and CRM tools (e.g., Freshdesk, Zendesk, Salesforce).&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Domain &amp;amp; Technical Knowledge&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Data Analysis &amp;amp; Advanced Excel: Strong hands-on proficiency in Advanced Excel (Pivot Tables, VLOOKUP/XLOOKUP, INDEX/MATCH, Logical Functions, Conditional Formatting, Data Validation, Macros/VBA, and Charting/Dashboards) for processing large datasets, performing trend analysis, and generating operational risk reports. Knowledge of SQL or Python/R for data extraction is a strong plus.&lt;/li&gt;\n&lt;li&gt;Anti-Money Laundering (AML) &amp;amp; Sanctions: Solid understanding of core AML regulations, Counter-Financing of Terrorism (CFT) concepts, KYC/KYCB protocols, and Sanctions screening frameworks.&lt;/li&gt;\n&lt;li&gt;Card Network Guidelines &amp;amp; Chargebacks: Familiarity with Visa/Mastercard dispute guidelines, stages/levels of chargebacks (e.g., pre-arbitration, arbitration), penalty structures, technical chargebacks, and specific fraud reason codes.&lt;/li&gt;\n&lt;li&gt;Transaction Monitoring &amp;amp; Anomalies: Proficiency in recognizing transaction patterns, high-risk merchant profiles, red-flag behaviors, and common fraud/money-laundering tactics.&lt;/li&gt;\n&lt;li&gt;Tooling &amp;amp; Technology: Hands-on experience or familiarity with CRM software (e.g., Freshdesk) and web-based monitoring/case-management engines.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;Core Behavioral &amp;amp; Analytical Competencies&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Attention to Detail &amp;amp; Accuracy: Exceptional analytical skills to pinpoint subtle anomalies, inconsistencies, or suspicious behaviors in complex transaction logs.&lt;/li&gt;\n&lt;li&gt;Interpersonal Skills: Friendly, professional, and pleasant demeanor over phone and email interactions with both internal and external stakeholders.&lt;/li&gt;\n&lt;li&gt;Exceptional Communication: Clear, concise, and structured written and verbal communication skills for case documentation and merchant escalation.&lt;/li&gt;\n&lt;li&gt;Active Listening &amp;amp; Problem Solving: Strong ability to comprehend, anticipate, and resolve multifaceted issues arising from partner banks, customers, and regulatory/cybercell bodies.&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;div class=&quot;gmail_default&quot;&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;&lt;span id=&quot;m_2989597180337834284gmail-m_4972969247898306296gmail-docs-internal-guid-3a65a3c2-7fff-88ff-9e94-8ab11a050d04&quot;&gt;Razorpay believes in and follows an equal employment opportunity policy that doesn&#39;t discriminate on gender, religion, sexual orientation, colour, nationality, age, etc. We welcome interests and applications from all groups and communities across the globe. &lt;/span&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;\n&lt;div class=&quot;gmail_default&quot;&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;\n&lt;div class=&quot;gmail_default&quot;&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;&lt;span id=&quot;m_2989597180337834284gmail-m_4972969247898306296gmail-docs-internal-guid-3d0a9248-7fff-a2fd-6fa3-5026f85768d7&quot;&gt;Follow us on &lt;a href=&quot;https://www.linkedin.com/company/razorpay/mycompany/&quot; target=&quot;_blank&quot; data-saferedirecturl=&quot;https://www.google.com/url?q=https://www.linkedin.com/company/razorpay/mycompany/&amp;amp;source=gmail&amp;amp;ust=1660290870959000&amp;amp;usg=AOvVaw0f6sCrv8Ce3IHBvN2Sev8Z&quot;&gt;LinkedIn&lt;/a&gt; &amp;amp; &lt;a href=&quot;https://twitter.com/Razorpay&quot; target=&quot;_blank&quot; data-saferedirecturl=&quot;https://www.google.com/url?q=https://twitter.com/Razorpay&amp;amp;source=gmail&amp;amp;ust=1660290870959000&amp;amp;usg=AOvVaw0ViuP9uutFg1qFCm2nHeh1&quot;&gt;Twitter&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;",
+    "id": "greenhouse-razorpaysoftwareprivatelimited-4764692005",
+    "match_score": 6,
+    "matched_skills": [
+      "Python",
+      "SQL",
+      "Excel"
+    ],
+    "tailored": {
+      "summary": "Detail-oriented graduate with foundational experience in data analysis, forensic technology job simulations, and digital fraud prevention initiatives. Proficient in Excel, SQL, Python, and Tableau to classify data, identify patterns, and support transaction and risk analysis objectives.",
+      "highlighted_skills": [
+        "Excel",
+        "SQL",
+        "Python",
+        "Tableau",
+        "Data Visualization",
+        "Query Optimization",
+        "Database Design"
+      ],
+      "experience_bullets": [
+        "Completed a Deloitte job simulation focused on data analysis and forensic technology techniques applicable to risk investigation",
+        "Utilized Excel to classify operational data and draw analytical conclusions to support decision-making",
+        "Designed and created an interactive data dashboard using Tableau for effective data monitoring and reporting"
+      ],
+      "project_bullets": [
+        "Led a community initiative on digital fraud prevention, analyzing common online scam patterns, phishing vectors, and cyber threats",
+        "Conducted instructional sessions and prepared comprehensive reference materials on secure digital transaction practices",
+        "Identified and resolved Clock Domain Crossing issues in complex SoC designs to improve overall system reliability and mitigate risks"
+      ],
+      "why_matched": "Matches Razorpay's risk analyst requirements by connecting the candidate's forensic technology coursework, digital fraud awareness project, and data classification skills in Excel and Tableau."
+    },
+    "tailored_resume_file": "greenhouse-razorpaysoftwareprivatelimited-4764692005.docx"
+  },
+  {
+    "source": "remoteok",
+    "company": "Reveleer",
+    "title": "Principal Analyst, Actuarial Services",
+    "location": "US Only",
+    "url": "https://remoteOK.com/remote-jobs/remote-principal-analyst-actuarial-services-reveleer-1139379",
+    "description": "<p><b><strong>Principal Analyst, Actuarial Services</strong></b><b><strong> </strong></b></p><p><span>Remote Opportunity</span><span> </span></p><p><b><strong>About Reveleer</strong></b><b><strong> </strong></b></p><p><span>Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health plans and provider organizations navigating the complexity of value-based care. Trusted by 80+ customer organizations nationwide, the platform integrates data, analytics, and intelligent workflow automation into one governed system designed to support traceable documentation across diagnoses, quality measures, and submissions. With regulatory expertise and transparent, human-in-the-loop AI at its core, Reveleer supports organizations working to advance care quality, strengthen documentation integrity, and sustain the operational readiness needed to navigate audits with confidence.</span><span> </span></p><p><b><strong>About the role:</strong></b><b><strong> </strong></b></p><p><span>You will impact Health plan and provider customers price, forecast, and plan programs from the models you build. You will also set how actuarial services work gets done at Reveleer. As our Principal Analyst, Actuarial Services you will lead health plan and risk adjustment analytics for each line of business for Reveleer customers across Medicare Advantage (MA), Medicare Advantage Prescription Drug (MAPD), Affordable Care Act (ACA), Medicaid, and provider value-based contracts.</span><span> </span></p><p><span>This role builds member-level models that quantify risk adjustment performance, HCC (Hierarchical Condition Category) capture, value, ROI, medical economics, utilization, and population health trends, and translates those models into customer-facing dashboards that inform pricing, forecasting, and program strategy.</span><span> </span></p><p><span>The Principal Analyst, Actuarial Services works directly with customer success, analytics, product, technical, engineering, operations, and clinical teams to convert raw claims, encounter, member, provider, and clinical data into decision-ready outputs. The role requires both technical model-building skill and the ability to explain actuarial and risk adjustment concepts to non-actuarial stakeholders, including provider and health plan executives. This is an individual contributor role with no direct reports.</span><span> </span></p><p><b><strong>What you will do:</strong></b><b><strong> </strong></b></p><ul><li><span>Build and maintain member-level actuarial models covering risk adjustment (RAF) performance, HCC capture and recapture, medical economics, utilization patterns, and population health metrics across MA, MAPD, ACA, and Medicaid populations.</span><span> </span></li><li><span>Develop analytics that support rate-setting for Medicare Advantage Bids, ACA rate filings, Medicaid capitation arrangements, and value-based contract terms.</span><span> </span></li><li><span>Reconcile RAF calculations against source files, including the Monthly Membership Report (MMR), Model Output Report (MOR), MAO-004, and the Beneficiary-Level file, and extend that reconciliation logic into customer-facing reporting.</span><span> </span></li><li><span>Design the actuarial and analytic logic behind customer-facing dashboards, partnering with data engineering and product teams to translate member-level models into usable, accurate, and timely visualizations.</span><span> </span></li><li><span>Produce forecasting and accrual models that support midyear and final settlement estimates, transfer payments, capital planning, and financial reporting for risk adjustment programs.</span><span> </span></li><li><span>Analyze utilization trends, medical loss ratio (MLR) drivers, and cost-of-care patterns to identify actionable opportunities for customers managing value-based contracts.</span><span> </span></li><li><span>Support MA and HHS RADV (Risk Adjustment Data Validation) readiness by modeling audit exposure and prioritizing chart review and coding efforts based on financial impact.</span><span> </span></li><li><span>Communicate model methodology, assumptions, and results clearly to actuarial and non-actuarial audiences, including customer executives.</span><span> </span></li><li><span>Partner with clinical, coding, retrieval, and provider engagement teams to align analytic outputs with chronic HCC recapture, care gap closure, and quality initiatives.</span><span> </span></li><li><span>Serve as the senior technical authority for health plan actuarial methodology, establishing modeling standards, assumptions documentation, and model review practices that product, customer success, analytics, and clinical teams adopt [hiring manager to confirm] as the first dedicated actuarial hire on the team.</span><span> </span></li></ul><p><b><strong>What you bring:</strong></b><b><strong> </strong></b></p><p><b><strong>Required qualifications</strong></b><b><strong> </strong></b></p><ul><li><span>10+ years of actuarial or actuarial-adjacent analytics experience in health plan pricing, risk adjustment, or medical economics. An actuarial credential (ASA or FSA) is not required.</span><span> </span></li><li><span>Direct pricing or performance modeling experience across Medicare Advantage (including MAPD) and ACA. Experience in Medicaid or value-based contracts is a plus.</span><span> </span></li><li><span>Hands-on experience in both Medicare Advantage (CMS-HCC) and ACA risk adjustment, including RAF score calculation, and the relationship between ICD-10 diagnosis coding and risk adjustment revenue.</span><span> </span></li><li><span>Demonstrated experience building member-level data models that feed reporting or dashboard tools, such as Tableau or Power BI.</span><span> </span></li><li><span>Proficiency in SQL and at least one statistical or scripting language, such as SAS, R, or Python.</span><span> </span></li><li><span>Experience using AI tools to speed up modeling and check the results.</span><span> </span></li><li><span>A track record of building analytics capabilities from the ground up.</span><span> </span></li><li><span>Bachelor's degree in actuarial science, mathematics, statistics, economics, or a related quantitative field, or equivalent experience.</span><span> </span></li><li><span>Experience presenting actuarial findings to executive audiences and explaining them clearly in writing.</span><span> </span></li></ul><p><b><strong>Preferred qualifications:</strong></b><b><strong> </strong></b></p><ul><li><span>Experience with CMS files, including the MMR, MOR, MAO-004, and Beneficiary-Level file.</span><span> </span></li><li><span>Experience with EDPS &amp; EDGE encounter submissions and encounter data quality processes.</span><span> </span></li><li><span>Prior experience supporting RADV &amp; IVA audit readiness or chart review prioritization.</span><span> </span></li><li><span>Familiarity with provider incentive program design tied to chronic HCC recapture or quality performance.</span><span> </span></li><li><span>Experience with financial forecasting, including ACA transfer payments and MA settlement accruals.</span><span> </span></li></ul><p><b><strong>Tools and technical skills:</strong></b><b><strong> </strong></b></p><p><span>SAS (Enterprise Guide), SQL, Tableau, Power BI, Microsoft Excel, R and RStudio, Python, Microsoft Access, and Microsoft Visual Basic (VBA) are all relevant to this role. Reveleer does not require proficiency in every tool listed. SQL and one statistical or scripting language are required. You can learn the rest on the job.</span><span> </span></p><p><span> </span></p><p><b><strong>WHAT YOU\u00e2\u0080\u0099LL RECEIVE:</strong></b><b><strong> </strong></b></p><p><span>\u00e2\u0080\u00a2 Competitive salary\u00e2\u0080\u00af</span><span> </span></p><p><span>\u00e2\u0080\u00a2 Medical, Dental and Vision benefits\u00e2\u0080\u00af</span><span> </span></p><p><span>\u00e2\u0080\u00a2 401k\u00e2\u0080\u00afwith Employer Match</span><span> </span></p><p><span>\u00e2\u0080\u00a2 Generous PTO plan\u00e2\u0080\u00af</span><span> </span></p><p><span>Our compensation reflects the cost of labor across several US geographic markets. Pay is based on several factors including market location and may vary depending on job-related knowledge, skills, and experience.</span><span> </span></p><p><span>Reveleer E-Verifies all new hires.</span><span> </span></p><p><span>Reveleer is an equal opportunity employer. We do not discriminate on the basis of race, religion, color, national origin, gender, gender identity, sexual orientation, age, marital status, veteran status, disability status or genetic information, in compliance with applicable federal, state and local law.</span><span> </span></p><br/><br/>Please mention the word **USABLE** and tag RMjAuODAuMTY2LjE5Mw== when applying to show you read the job post completely (#RMjAuODAuMTY2LjE5Mw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+    "id": "remoteok-1139379",
+    "match_score": 6,
+    "matched_skills": [
+      "Python",
+      "SQL",
+      "Power BI",
+      "Tableau",
+      "Excel"
+    ],
+    "tailored": {
+      "summary": "Aspiring analytics professional with a strong foundation in Python, SQL, Excel, and data visualization tools like Tableau and Power BI. Experienced in designing interactive dashboards, classifying structured data, and deriving actionable business conclusions from complex datasets. Eager to leverage analytical modeling and data visualization skills to support accurate reporting and business intelligence needs.",
+      "highlighted_skills": [
+        "Tableau",
+        "Excel",
         "Data Visualization",
         "SQL",
         "Python",
-        "Excel",
-        "Tableau",
         "Power BI",
         "Database Design",
-        "AI fundamentals"
+        "Query Optimization"
       ],
       "experience_bullets": [
-        "Completed a Deloitte data analytics and forensic technology simulation focused on processing data and extracting actionable business conclusions.",
-        "Utilized Excel for data classification, pattern identification, and analytical decision support.",
-        "Developed interactive data dashboards in Tableau to communicate key analytical findings and visual reports."
+        "Designed and delivered data visualizations and dashboards using Tableau to communicate key analytical findings effectively",
+        "Utilized Excel to classify complex datasets, perform data analysis, and establish actionable business conclusions",
+        "Conducted analytical workflows and data investigations in a simulated corporate environment to ensure data integrity and actionable reporting"
       ],
       "project_bullets": [
-        "Analyzed complex SoC designs to identify, evaluate, and resolve Clock Domain Crossing issues, improving design reliability.",
-        "Prepared structured informational materials and conducted sessions on cyber fraud prevention and secure digital practices."
+        "Executed rigorous verification and validation processes using technical tools to detect and mitigate systemic risks",
+        "Analyzed and reconciled complex system data issues to ensure high operational reliability and design integrity",
+        "Developed educational materials and conducted analytical presentations to communicate critical fraud risk concepts to broad audiences"
       ],
-      "why_matched": "The candidate brings hands-on data analysis, Excel classification, and Tableau dashboarding experience, aligning with the job's focus on analytical problem-solving and reporting."
+      "why_matched": "Tailored candidate's core dashboarding, data classification, and technical validation capabilities in Excel and Tableau to align with the role's emphasis on data analysis, dashboard design, and translating raw data into business outputs."
     },
-    "tailored_resume_file": "greenhouse-alphasenseindia-8857587002.docx"
+    "tailored_resume_file": "remoteok-1139379.docx"
   },
   {
     "source": "greenhouse",
@@ -136,28 +216,25 @@
       "SQL"
     ],
     "tailored": {
-      "summary": "Detail-oriented Electronics and Communication Engineering graduate with technical expertise in Python, SQL, database design, and AI fundamentals. Demonstrates a strong foundation in verification testing, issue identification, and analytical problem-solving across the product development lifecycle. Eager to apply adaptable technical skills and rigorous verification practices to an entry-level engineering role at Razorpay.",
+      "summary": "Engineering graduate with a strong foundation in Python, database design, and systematic verification methodologies across the product life cycle. Eager to leverage technical problem-solving, testing rigor, and scripting skills to drive system reliability and support productivity at Razorpay.",
       "highlighted_skills": [
         "Python",
         "SQL",
         "Database Design",
         "Query Optimization",
-        "AI fundamentals",
-        "CDC verification (SoC/hardware)",
-        "Data Visualization",
-        "Excel"
+        "AI fundamentals"
       ],
       "experience_bullets": [
-        "Completed a Deloitte simulation focused on structured analytical workflows, forensic technology methods, and data evaluation",
-        "Constructed analytical data dashboards in Tableau to assist in monitoring productivity and project metrics",
-        "Utilized Excel to categorize system data and draw conclusions to support operational efficiency"
+        "Executed an end-to-end data analysis and forensic technology simulation to support analytical evaluation and operational problem-solving",
+        "Developed interactive data dashboards using Tableau to track metrics and enhance visibility for decision-making",
+        "Utilized Excel for structured data classification to extract actionable business insights and support product outcomes"
       ],
       "project_bullets": [
-        "Executed end-to-end Clock Domain Crossing (CDC) verification strategies, testing complex SoC designs to detect and resolve technical risks",
-        "Mitigated reliability issues across the design lifecycle by detecting metastability risks using industry-standard tools",
-        "Organized digital fraud awareness sessions and authored technical guidance on cyber fraud prevention and safe digital practices"
+        "Implemented rigorous verification strategies using industry-standard tools to identify and resolve critical design issues early in the build cycle",
+        "Improved overall design reliability by proactively detecting and mitigating metastability risks in complex systems",
+        "Analyzed online security risks, scams, and digital fraud patterns, creating informational materials to promote secure digital operations"
       ],
-      "why_matched": "Tailored the candidate's verified background in Python, testing/verification, and data analysis to emphasize analytical problem-solving and lifecycle reliability without inventing unlisted DevOps tools."
+      "why_matched": "Leverages the candidate's core Python proficiency, structured verification and testing mindset, and database knowledge to support foundational system reliability across the product lifecycle."
     },
     "tailored_resume_file": "greenhouse-razorpaysoftwareprivatelimited-4730552005.docx"
   },
@@ -175,28 +252,44 @@
       "Excel"
     ],
     "tailored": {
-      "summary": "Entry-level Electronics and Communication Engineering graduate with foundational skills in Python, SQL, database design, and query optimization. Demonstrates an analytical approach and an ownership mindset developed through data analysis simulations and technical SoC verification projects.",
+      "summary": "Detail-oriented engineering graduate with strong technical foundations in Python, SQL, database design, and query optimization. Demonstrates an ownership mindset with experience analyzing complex data, diagnosing system-level risks, and delivering structured technical solutions. Eager to contribute disciplined analytical problem-solving and rigorous engineering practices to backend and data-driven initiatives.",
       "highlighted_skills": [
         "Python",
         "SQL",
-        "Query Optimization",
         "Database Design",
-        "Data Visualization",
-        "Excel"
+        "Query Optimization"
       ],
       "experience_bullets": [
-        "Completed a Deloitte job simulation performing data analysis and applying forensic technology principles",
-        "Designed an interactive data dashboard using Tableau to visualize key analytics",
-        "Utilized Excel to classify dataset information and synthesize business insight"
+        "Executed data analysis and forensic technology workflows during a Deloitte simulation to analyze data integrity and derive actionable business conclusions.",
+        "Engineered visual data dashboards in Tableau to monitor key metrics and facilitate operational visibility.",
+        "Classified and processed structured datasets using Excel to resolve analytical problems and support business decisions."
       ],
       "project_bullets": [
-        "Identified and resolved Clock Domain Crossing (CDC) issues in complex System-on-Chip (SoC) designs using industry-standard tools",
-        "Enhanced design reliability by identifying and mitigating potential metastability risks",
-        "Conducted educational sessions and authored materials on digital fraud prevention and online safety best practices"
+        "Identified and mitigated Clock Domain Crossing issues in complex SoC architectures to maximize system reliability and prevent metastability risks.",
+        "Implemented rigorous verification strategies using industry-standard engineering tools to ensure architectural stability.",
+        "Took end-to-end ownership in designing educational materials and leading sessions on digital fraud prevention, phishing, and cybersecurity awareness."
       ],
-      "why_matched": "While the target role is an Engineering Manager position, the profile emphasizes the candidate's core backend analytical skills, SQL/database knowledge, and technical problem-solving derived strictly from their original background."
+      "why_matched": "Tailored candidate's core proficiencies in Python, SQL, and database concepts along with rigorous system verification experience to reflect the engineering excellence and ownership values of the backend organization."
     },
     "tailored_resume_file": "lever-meesho-cb16706c-296f-4567-a41f-86206a54ee29.docx"
+  },
+  {
+    "source": "remoteok",
+    "company": "Mind Computing",
+    "title": "AWS Developer (Remote Opportunity)",
+    "location": "US Only",
+    "url": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
+    "description": "<p><span>Mind Computing is seeking a fulltime, 100% remote </span><b><strong>AWS Developer</strong></b><span> to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have hands on experience designing, developing, and implementing scalable, secure, and high-performance cloud-based applications using Amazon Web Services (AWS). This individual will bring strong expertise in AWS services, application development, cloud architecture, and DevOps practices.</span></p><p><span>The AWS Developer will collaborate with cross-functional teams to build cloud-native solutions, develop application integrations, and optimize cloud environments to meet business and technical requirements.</span></p><p><span>The candidate must reside within the continental US.</span></p><p><b><strong>Responsibilities:</strong></b></p><ul><li><span>Design, develop, and deploy cloud-based applications and solutions using AWS services.</span></li><li><span>Build and maintain applications using AWS services such as EC2, Lambda, S3, DynamoDB, RDS, and API Gateway.</span></li><li><span>Develop serverless applications and workflows using AWS Lambda, API Gateway, and Step Functions.</span></li><li><span>Develop and maintain Infrastructure as Code (IaC) using Terraform and/or AWS CloudFormation.</span></li><li><span>Implement secure cloud solutions by applying AWS security best practices, including IAM, encryption, access controls, and compliance requirements.</span></li><li><span>Optimize application performance, scalability, availability, and cloud resource utilization.</span></li><li><span>Develop and maintain CI/CD pipelines using AWS CodePipeline, CodeBuild, CodeDeploy, and related automation tools.</span></li><li><span>Monitor, troubleshoot, and improve application performance using AWS CloudWatch and other logging and monitoring solutions.</span></li><li><span>Design and manage relational and NoSQL database solutions using AWS services such as RDS and DynamoDB.</span></li><li><span>Develop and integrate REST APIs and connect cloud applications with external systems and services.</span></li><li><span>Collaborate with development, engineering, and project teams to translate technical requirements into effective cloud-based solutions.</span></li><li><span>Stay current with AWS services, cloud development best practices, and emerging technologies.</span></li><li><span>Perform additional duties as needed to support project objectives and organizational innovation initiatives.</span></li></ul><p><b><strong>Qualifications:</strong></b></p><ul><li><span>Bachelor's degree in Computer Science, Information Technology, or a related field, or equivalent practical experience.</span></li><li><span>5+ years of experience as an AWS Developer, Cloud Engineer, or in a similar cloud application development role.</span></li><li><span>Strong hands-on experience with AWS services, cloud architecture, and cloud-native application development.</span></li><li><span>Proficiency in at least one programming language, such as Python, Node.js, or Java.</span></li><li><span>Experience developing serverless applications using AWS Lambda and API Gateway.</span></li><li><span>Experience with Infrastructure as Code tools, including Terraform and/or AWS CloudFormation.</span></li><li><span>Knowledge of AWS networking, security, identity management, and compliance best practices.</span></li><li><span>Experience designing and managing relational and NoSQL databases, including AWS RDS and DynamoDB.</span></li><li><span>Understanding of DevOps principles, CI/CD pipelines, and application deployment automation.</span></li><li><span>Familiarity with containerization and orchestration technologies such as Docker and Kubernetes.</span></li><li><span>Experience developing and integrating REST APIs.</span></li><li><span>Strong analytical, troubleshooting, problem-solving, and communication skills.</span></li></ul><p><b><strong>Additional Qualifications:</strong></b></p><ul><li><span>Prior experience supporting the Department of Veterans Affairs (VA), VA Office of Information and Technology (OI&amp;T), Veterans Health Administration (VHA) or other federal agencies.</span></li><li><span>One or more of the following certifications: AWS Certified Developer\u00e2\u0080\u0093Associate or AWS Certified Solutions Architect</span></li><li><span>Hands on experience developing applications and automation using Python.</span></li><li><span>Experience integrating AWS applications with third-party SaaS platforms such as Pega, ServiceNow, and Jira.</span></li><li><span>Experience with AWS machine learning, big data, or Internet of Things (IoT) services.</span></li><li><span>Knowledge of multi-cloud strategies and hybrid cloud architecture.</span></li><li><span>Ability to obtain a government security clearance.</span></li></ul><p><b><strong>Benefits:</strong></b></p><ul><li><span>Medical/Dental/Vision</span></li><li><span>401k with Employer Match</span></li><li><span>PTO + Federal Holidays</span></li><li><span>Corporate Laptop</span></li><li><span>Training Opportunities</span></li><li><span>Remote Opportunity</span></li></ul><p><span>Note: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.</span></p><p><span>Mind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.</span></p><p><span>At this time, we are unable to offer sponsorship.</span></p><br/><br/>Please mention the word **GLITTER** and tag RMjAuODAuMTY2LjE5Mw== when applying to show you read the job post completely (#RMjAuODAuMTY2LjE5Mw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+    "id": "remoteok-1139381",
+    "match_score": 4,
+    "matched_skills": [
+      "Python",
+      "SQL"
+    ],
+    "tailored": {
+      "why_matched": "Tailored resume unavailable for this job (AI step failed). Matched on skills: Python, SQL"
+    },
+    "tailored_resume_file": null
   },
   {
     "source": "remoteok",
@@ -204,7 +297,7 @@
     "title": "Onboarding Engineer - MEXICO",
     "location": "North America",
     "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
-    "description": "<p>At CDW, we make it happen, together. Trust, connection, and commitment are at the heart of how we work together to deliver for our customers. It\u00e2\u0080\u0099s why we\u00e2\u0080\u0099re coworkers, not just employees. Coworkers who genuinely believe in supporting our customers and one another. We collectively forge our path forward with a level of commitment that speaks to who we are and where we\u00e2\u0080\u0099re headed. We\u00e2\u0080\u0099re proud to share our story and Make Amazing Happen at CDW.</p><p><b>Job Summary:</b></p><br /><p>Help deliver exceptional cloud onboarding experiences.</p><br /><ul><li>Join our Customer Onboarding team as an Onboarding Engineer, where you'll deploy AWS cloud management and security solutions, troubleshoot technical challenges, and collaborate with customers and internal teams to deliver successful onboarding experiences. </li><li>We're looking for a hands-on, customer-focused engineer who works independently, manages competing priorities, and contributes to continuous improvement.</li></ul><br /><p><b>What You'll Do:</b></p><br /><p>Key Accountabilities</p><br /><ul><li>Technical Delivery: Execute accurate, timely customer onboarding and offboarding deployments. </li><li>Customer Collaboration: Serve as a technical point of contact for customers and internal teams. </li><li>Operational Excellence: Support deployment efficiency through automation, documentation, and process improvements. </li><li>Ownership: Independently manage assigned work, communicate progress, and meet commitments.</li></ul><br /><p>Key Responsibilities</p><br /><ul><li>Deploy, configure, troubleshoot, and validate Mission tooling, including Terraform modules, monitoring agents, and security solutions. </li><li>Perform AWS environment assessments and technical discovery, including Environment Asset Discovery worksheets. </li><li>Provide customer guidance on AWS best practices, including backups, patching, runbooks, and account management. </li><li>Support customer offboarding through tooling removal and technical transitions. </li><li>Maintain technical documentation, deployment procedures, and knowledge articles. </li><li>Communicate deployment status, risks, and blockers while coordinating with customers and internal engineering teams. </li><li>Provide technical guidance and training on Mission tooling. </li><li>Manage concurrent deployments, priorities, and deadlines across multiple work intake and tracking systems. </li><li>Identify opportunities to improve deployment processes through automation and scripting. </li></ul><br /><p><b>What We're Looking For:</b></p><br /><p>Required Qualifications</p><br /><ul><li>5+ years of experience in technical engineering, systems administration, cloud infrastructure, or related roles. </li><li>Hands-on AWS experience, including EC2, RDS, VPC, CloudWatch, Elastic Load Balancing, and CloudFront. </li><li>Experience with Linux and Windows administration and networking fundamentals (DNS, VPNs, SSL/TLS). </li><li>Familiarity with infrastructure as code and automation tools such as Terraform, CloudFormation, Python, Bash, or APIs. </li><li>Strong technical troubleshooting, problem-solving, and documentation skills. </li><li>Excellent communication and organizational skills, with the ability to independently manage multiple priorities and customer deployments.</li></ul><br /><p>Preferred Qualifications</p><br /><ul><li>Experience deploying monitoring or security solutions such as New Relic, CrowdStrike, or similar tools. </li><li>Familiarity with web servers and application environments, including Apache, nginx, Tomcat, IIS, LAMP, Ruby on Rails, Java, or ASP.NET. </li><li>Experience with customer-facing technical deployments and process automation. </li></ul><br /><p>Certifications &amp; Availability</p><br /><ul><li>AWS Associate-level certification required at hire or within 90 days of employment. </li><li>Availability for occasional work outside standard business hours, including nights, weekends, and holidays.</li></ul><br /><p><span><span>Pay range: </span></span>MXN $660,000 \u00e2\u0080\u0093 $755,200 annually<span><span> depending on experience and skill set\u00c2\u00a0<br />Benefits overview: </span></span><a href=\"https://cdw.benefit-info.com/\"><span><u>https://cdw.benefit-info.com/</u></span></a><span><span>\u00c2\u00a0<br />Salary ranges may be subject to geographic differentials\u00e2\u0080\u00af</span><span>\u00c2\u00a0</span></span></p><p></p><p><b>CDW is committed to being an AI-fluent organization</b></p>We\u00e2\u0080\u0099re looking for people who bring curiosity, a learner\u00e2\u0080\u0099s mindset, and a willingness to engage with ever-evolving technology and tools. We value adopting AI as a partner, openness to experimentation, and a shared interest in learning together on AI. Our goal is to create a culture where AI enhances\u00e2\u0080\u0094not replaces\u00e2\u0080\u0094human creativity and decision-making. You don\u00e2\u0080\u0099t need to be an expert today; what matters is your readiness to explore, adapt, and grow with us as we integrate AI responsibly and effectively into our work.<p></p><p>Additionally, CDW is committed to fostering an equitable, transparent, and respectful hiring process for all applicants. During our application process, our goal is to understand your experience, strengths, skills, and qualifications. As an AI forward company, we see AI not just as a tool, but as a catalyst for new ways of thinking, creating, and communicating. We encourage candidates to embrace an AI mindset, one that\u00e2\u0080\u0099s curious, adaptive, and ready to explore what\u00e2\u0080\u0099s possible. We welcome thoughtful use of AI to expand your perspective and elevate how you share your story, while ensuring your application remains rooted in your own background, judgment, and voice.</p><p></p><p><b>About Us</b></p><p>CDW is a Fortune 500 technology solutions provider that helps businesses, government, education, and healthcare organizations achieve what\u00e2\u0080\u0099s possible through technology. What makes CDW different isn\u00e2\u0080\u0099t just what we do\u00e2\u0080\u0094it\u00e2\u0080\u0099s how we do it. At CDW we act as one\u00e2\u0080\u0094building trust, speaking candidly, and working together to achieve more. We play to win\u00e2\u0080\u0094focusing on what matters most and delivering for our customers. And we think forward\u00e2\u0080\u0094staying curious, moving fast, and continuously learning. We believe meaningful work happens when people feel supported, heard, and empowered to contribute. That\u00e2\u0080\u0099s why we think of ourselves as coworkers, not just employees\u00e2\u0080\u0094working together to solve complex challenges and deliver real impact for our customers and communities.</p><p>\u00c2\u00a0</p><p>As a full\u00e2\u0080\u0091stack, full\u00e2\u0080\u0091lifecycle technology partner, CDW brings deep expertise, strong relationships, and broad industry knowledge to help turn ideas into outcomes. When you join CDW, you become part of a collaborative environment where your work matters, your growth is supported, and your contributions help shape what\u00e2\u0080\u0099s next.</p><p>Together, we deliver the full promise of what technology can do. <b>Together, we Make Amazing Happen.</b></p><p>\u00c2\u00a0</p><p>CDW is an equal opportunity employer. All qualified applicants will receive consideration for employment without regards to race, color, religion, sex, sexual orientation, gender identity, national origin, disability status, protected veteran status or any other basis prohibited by state and local law.\u00e2\u0080\u00af\u00e2\u0080\u00af\u00e2\u0080\u00af\u00e2\u0080\u00af\u00e2\u0080\u00af\u00c2\u00a0</p><br/><br/>Please mention the word **DEDICATED** and tag RNC4xNTQuNDAuNw== when applying to show you read the job post completely (#RNC4xNTQuNDAuNw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+    "description": "<p>At CDW, we make it happen, together. Trust, connection, and commitment are at the heart of how we work together to deliver for our customers. It\u00e2\u0080\u0099s why we\u00e2\u0080\u0099re coworkers, not just employees. Coworkers who genuinely believe in supporting our customers and one another. We collectively forge our path forward with a level of commitment that speaks to who we are and where we\u00e2\u0080\u0099re headed. We\u00e2\u0080\u0099re proud to share our story and Make Amazing Happen at CDW.</p><p><b>Job Summary:</b></p><br /><p>Help deliver exceptional cloud onboarding experiences.</p><br /><ul><li>Join our Customer Onboarding team as an Onboarding Engineer, where you'll deploy AWS cloud management and security solutions, troubleshoot technical challenges, and collaborate with customers and internal teams to deliver successful onboarding experiences. </li><li>We're looking for a hands-on, customer-focused engineer who works independently, manages competing priorities, and contributes to continuous improvement.</li></ul><br /><p><b>What You'll Do:</b></p><br /><p>Key Accountabilities</p><br /><ul><li>Technical Delivery: Execute accurate, timely customer onboarding and offboarding deployments. </li><li>Customer Collaboration: Serve as a technical point of contact for customers and internal teams. </li><li>Operational Excellence: Support deployment efficiency through automation, documentation, and process improvements. </li><li>Ownership: Independently manage assigned work, communicate progress, and meet commitments.</li></ul><br /><p>Key Responsibilities</p><br /><ul><li>Deploy, configure, troubleshoot, and validate Mission tooling, including Terraform modules, monitoring agents, and security solutions. </li><li>Perform AWS environment assessments and technical discovery, including Environment Asset Discovery worksheets. </li><li>Provide customer guidance on AWS best practices, including backups, patching, runbooks, and account management. </li><li>Support customer offboarding through tooling removal and technical transitions. </li><li>Maintain technical documentation, deployment procedures, and knowledge articles. </li><li>Communicate deployment status, risks, and blockers while coordinating with customers and internal engineering teams. </li><li>Provide technical guidance and training on Mission tooling. </li><li>Manage concurrent deployments, priorities, and deadlines across multiple work intake and tracking systems. </li><li>Identify opportunities to improve deployment processes through automation and scripting. </li></ul><br /><p><b>What We're Looking For:</b></p><br /><p>Required Qualifications</p><br /><ul><li>5+ years of experience in technical engineering, systems administration, cloud infrastructure, or related roles. </li><li>Hands-on AWS experience, including EC2, RDS, VPC, CloudWatch, Elastic Load Balancing, and CloudFront. </li><li>Experience with Linux and Windows administration and networking fundamentals (DNS, VPNs, SSL/TLS). </li><li>Familiarity with infrastructure as code and automation tools such as Terraform, CloudFormation, Python, Bash, or APIs. </li><li>Strong technical troubleshooting, problem-solving, and documentation skills. </li><li>Excellent communication and organizational skills, with the ability to independently manage multiple priorities and customer deployments.</li></ul><br /><p>Preferred Qualifications</p><br /><ul><li>Experience deploying monitoring or security solutions such as New Relic, CrowdStrike, or similar tools. </li><li>Familiarity with web servers and application environments, including Apache, nginx, Tomcat, IIS, LAMP, Ruby on Rails, Java, or ASP.NET. </li><li>Experience with customer-facing technical deployments and process automation. </li></ul><br /><p>Certifications &amp; Availability</p><br /><ul><li>AWS Associate-level certification required at hire or within 90 days of employment. </li><li>Availability for occasional work outside standard business hours, including nights, weekends, and holidays.</li></ul><br /><p><span><span>Pay range: </span></span>MXN $660,000 \u00e2\u0080\u0093 $755,200 annually<span><span> depending on experience and skill set\u00c2\u00a0<br />Benefits overview: </span></span><a href=\"https://cdw.benefit-info.com/\"><span><u>https://cdw.benefit-info.com/</u></span></a><span><span>\u00c2\u00a0<br />Salary ranges may be subject to geographic differentials\u00e2\u0080\u00af</span><span>\u00c2\u00a0</span></span></p><p></p><p><b>CDW is committed to being an AI-fluent organization</b></p>We\u00e2\u0080\u0099re looking for people who bring curiosity, a learner\u00e2\u0080\u0099s mindset, and a willingness to engage with ever-evolving technology and tools. We value adopting AI as a partner, openness to experimentation, and a shared interest in learning together on AI. Our goal is to create a culture where AI enhances\u00e2\u0080\u0094not replaces\u00e2\u0080\u0094human creativity and decision-making. You don\u00e2\u0080\u0099t need to be an expert today; what matters is your readiness to explore, adapt, and grow with us as we integrate AI responsibly and effectively into our work.<p></p><p>Additionally, CDW is committed to fostering an equitable, transparent, and respectful hiring process for all applicants. During our application process, our goal is to understand your experience, strengths, skills, and qualifications. As an AI forward company, we see AI not just as a tool, but as a catalyst for new ways of thinking, creating, and communicating. We encourage candidates to embrace an AI mindset, one that\u00e2\u0080\u0099s curious, adaptive, and ready to explore what\u00e2\u0080\u0099s possible. We welcome thoughtful use of AI to expand your perspective and elevate how you share your story, while ensuring your application remains rooted in your own background, judgment, and voice.</p><p></p><p><b>About Us</b></p><p>CDW is a Fortune 500 technology solutions provider that helps businesses, government, education, and healthcare organizations achieve what\u00e2\u0080\u0099s possible through technology. What makes CDW different isn\u00e2\u0080\u0099t just what we do\u00e2\u0080\u0094it\u00e2\u0080\u0099s how we do it. At CDW we act as one\u00e2\u0080\u0094building trust, speaking candidly, and working together to achieve more. We play to win\u00e2\u0080\u0094focusing on what matters most and delivering for our customers. And we think forward\u00e2\u0080\u0094staying curious, moving fast, and continuously learning. We believe meaningful work happens when people feel supported, heard, and empowered to contribute. That\u00e2\u0080\u0099s why we think of ourselves as coworkers, not just employees\u00e2\u0080\u0094working together to solve complex challenges and deliver real impact for our customers and communities.</p><p>\u00c2\u00a0</p><p>As a full\u00e2\u0080\u0091stack, full\u00e2\u0080\u0091lifecycle technology partner, CDW brings deep expertise, strong relationships, and broad industry knowledge to help turn ideas into outcomes. When you join CDW, you become part of a collaborative environment where your work matters, your growth is supported, and your contributions help shape what\u00e2\u0080\u0099s next.</p><p>Together, we deliver the full promise of what technology can do. <b>Together, we Make Amazing Happen.</b></p><p>\u00c2\u00a0</p><p>CDW is an equal opportunity employer. All qualified applicants will receive consideration for employment without regards to race, color, religion, sex, sexual orientation, gender identity, national origin, disability status, protected veteran status or any other basis prohibited by state and local law.\u00e2\u0080\u00af\u00e2\u0080\u00af\u00e2\u0080\u00af\u00e2\u0080\u00af\u00e2\u0080\u00af\u00c2\u00a0</p><br/><br/>Please mention the word **DEDICATED** and tag RMjAuODAuMTY2LjE5Mw== when applying to show you read the job post completely (#RMjAuODAuMTY2LjE5Mw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
     "id": "remoteok-1139277",
     "match_score": 4,
     "matched_skills": [
@@ -212,27 +305,8 @@
       "Excel"
     ],
     "tailored": {
-      "summary": "Detail-oriented Electronics and Communication Engineering graduate with a strong foundation in Python, database design, and technical troubleshooting. Experienced in executing technical verification strategies, analyzing structured data, and preparing documentation and training materials to support successful technical deliverables.",
-      "highlighted_skills": [
-        "Python",
-        "SQL",
-        "Database Design",
-        "Excel",
-        "IoT fundamentals",
-        "AI fundamentals"
-      ],
-      "experience_bullets": [
-        "Executed technical data analysis and forensic technology procedures during a Deloitte job simulation to draw structured business conclusions.",
-        "Utilized Excel to classify operational datasets and document key analytical findings.",
-        "Created clear data dashboards using Tableau to communicate insights and technical information effectively."
-      ],
-      "project_bullets": [
-        "Identified and resolved complex technical issues in SoC designs using industry-standard tools to improve design reliability.",
-        "Implemented structured verification strategies and technical documentation to detect risks and prevent operational failures.",
-        "Conducted sessions and prepared materials on safe digital practices, cybersecurity awareness, and fraud prevention."
-      ],
-      "why_matched": "Emphasized candidate's existing Python, technical troubleshooting, documentation, and security awareness experience to align as closely as possible with the technical delivery requirements of the job description."
+      "why_matched": "Tailored resume unavailable for this job (AI step failed). Matched on skills: Python, Excel"
     },
-    "tailored_resume_file": "remoteok-1139277.docx"
+    "tailored_resume_file": null
   }
 ]
